@@ -1,8 +1,7 @@
 <h1 align="center">Hi there, I'm Brian 👋</h1>
 
 <p align="center">
-  🎓 Computer Science Student · 💻 Frontend Developer<br/>
-  <i>I love turning ideas into code.</i>
+  Computer Science Student | Software Developer<br/>
 </p>
 
 <p align="center">
@@ -14,15 +13,14 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 Studying Computer Science at **Universitas Brawijaya**
-- 💻 Currently focusing on **Frontend Development**
-- 🎯 Goal: become a **Full Stack Developer**
-- 🌱 Learning **Databases** and **DSA**
-- 👯 Open to collaborating on **student projects**
+Studying Computer Science at **Universitas Brawijaya**<br>
+Currently focusing on **Frontend Development** <br>
+Learning **Databases** and **DSA**<br>
+Open to collaborating on **student projects**<br>
 
-## 💻 Tech Stack
+## Tech Stack
 
 **Languages**<br/>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -46,7 +44,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <picture>
@@ -61,7 +59,7 @@
   <img height="185" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=brian-naufal&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact" />
 </p>
 
-## ✍️ Random Dev Quote
+## Random Dev Quote
 
 <p align="center">
   <img alt="Random dev quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
